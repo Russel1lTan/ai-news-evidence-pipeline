@@ -1,0 +1,49 @@
+{
+  "scope": "AI model product intelligence from named primary sources",
+  "maxSources": 6,
+  "sources": [
+    {
+      "id": "openai-tibo",
+      "person": "Tibo",
+      "url": "https://x.com/thsottiaux",
+      "roleScope": "product_owner",
+      "topics": ["Codex", "ChatGPT product changes", "usage limits"]
+    },
+    {
+      "id": "openai-developers",
+      "person": "OpenAI Developers",
+      "url": "https://x.com/OpenAIDevs",
+      "roleScope": "official_team",
+      "topics": ["Codex", "API releases", "developer platform"]
+    },
+    {
+      "id": "claude-developers",
+      "person": "Claude Developers",
+      "url": "https://x.com/ClaudeDevs",
+      "roleScope": "official_team",
+      "topics": ["Claude Code", "API releases", "usage limits"]
+    },
+    {
+      "id": "claude",
+      "person": "Claude",
+      "url": "https://x.com/claudeai",
+      "roleScope": "official_team",
+      "topics": ["Claude app", "model releases"]
+    },
+    {
+      "id": "deepseek",
+      "person": "DeepSeek",
+      "url": "https://x.com/deepseek_ai",
+      "roleScope": "official_team",
+      "topics": ["model releases", "API changes", "pricing"]
+    },
+    {
+      "id": "qwen",
+      "person": "Qwen",
+      "url": "https://x.com/Alibaba_Qwen",
+      "roleScope": "official_team",
+      "topics": ["model releases", "open weights", "API changes"],
+      "verifyAccountBeforeFirstUse": true
+    }
+  ]
+}

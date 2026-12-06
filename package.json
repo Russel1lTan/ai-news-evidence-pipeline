@@ -1,0 +1,14 @@
+{
+  "name": "xhs-ai-person-intel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-first Xiaohongshu AI person-intelligence pipeline",
+  "scripts": {
+    "test": "node --test",
+    "process": "node src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

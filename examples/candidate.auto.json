@@ -1,0 +1,23 @@
+{
+  "sourceId": "openai-codex-lead",
+  "originalUrl": "https://x.com/example/status/42",
+  "claimKey": "codex model release 42",
+  "evidenceSnapshot": "evidence/status-42.png",
+  "capturedAt": "2026-08-24T01:00:00.000Z",
+  "contextComplete": true,
+  "sourceTrust": 99,
+  "newsScore": 91,
+  "translationChecked": true,
+  "eventType": "model_release",
+  "roleScope": "product_owner",
+  "modality": "confirmed",
+  "riskFlags": [],
+  "personName": "Tibo",
+  "headline": "Codex ships a new model",
+  "originalText": "A new Codex model is available today.",
+  "translation": "\u65b0\u7248 Codex \u6a21\u578b\u4eca\u65e5\u4e0a\u7ebf\u3002",
+  "judgment": "\u8fd9\u662f\u5df2\u786e\u8ba4\u7684\u4ea7\u54c1\u53d1\u5e03\uff0c\u53ef\u4ee5\u8fdb\u5165\u53d1\u5e03\u961f\u5217\u3002",
+  "publishedAt": "2026-08-24 01:00 UTC",
+  "verificationStatus": "\u8eab\u4efd\u4e0e\u539f\u6587\u5df2\u6838\u9a8c",
+  "boundary": "\u5df2\u786e\u8ba4"
+}

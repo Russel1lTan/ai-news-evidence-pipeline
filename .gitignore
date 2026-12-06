@@ -1,0 +1,6 @@
+data/
+out/
+evidence/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

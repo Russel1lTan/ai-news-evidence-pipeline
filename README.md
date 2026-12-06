@@ -28,6 +28,16 @@ data/stories.sqlite, and writes a bundle under out/.
 
 Run the same candidate twice. The second run is routed to review as a duplicate.
 
+## How it was built
+
+Built with an AI coding agent (OpenAI Codex), working to my specification:
+
+- the publication gates;
+- the evidence-ledger design;
+- the test cases.
+
+I reviewed and accepted the result.
+
 ## Boundaries
 
 This repository does not contain credentials and does not bypass Xiaohongshu

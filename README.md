@@ -2,6 +2,12 @@
 
 A low-cost, evidence-first pipeline for a focused Xiaohongshu AI news account.
 
+**Stack:** Node.js 24 (ES modules) · SQLite · `node:test`, with no runtime dependencies beyond Node.
+
+![Generated five-card set](docs/images/card-set.png)
+
+*A five-card set the pipeline generated from the bundled example candidate: cover, primary source, translation, judgement and evidence chain.*
+
 ## What is implemented
 
 - Primary-source publication gates and role-scope checks
